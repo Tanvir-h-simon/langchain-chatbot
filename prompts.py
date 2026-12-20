@@ -1,6 +1,5 @@
 from langchain_core.prompts import PromptTemplate
 
-
 programming_prompt = PromptTemplate(
     input_variables=["question"],
     template=(

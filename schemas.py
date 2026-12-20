@@ -1,6 +1,5 @@
 from pydantic import BaseModel, Field
 
-
 class ChatResponse(BaseModel):
     answer: str = Field(description="The main answer to the user question")
     summary: str = Field(description="A short summary of the answer")
